@@ -1,0 +1,72 @@
+## Billing & Subscriptions
+
+Q: How do I upgrade my plan?
+A: To upgrade your plan, go to Settings > Billing > Change Plan. Select the plan you want and confirm payment. The upgrade takes effect immediately and you are charged a prorated amount for the remainder of the billing cycle.
+
+Q: How do I cancel my subscription?
+A: You can cancel at any time from Settings > Billing > Cancel Subscription. Your account remains active until the end of the current billing period. We do not offer refunds for partial months.
+
+Q: What payment methods do you accept?
+A: We accept all major credit and debit cards (Visa, Mastercard, Amex), as well as PayPal. For annual enterprise plans, we also support bank transfers and purchase orders.
+
+Q: Why was my card declined?
+A: Card declines can happen for several reasons: insufficient funds, expired card, or your bank flagging the charge. Please check your card details in Settings > Billing > Payment Method, or try a different card. If the issue persists, contact your bank.
+
+Q: Can I get an invoice for my payment?
+A: Yes. All invoices are automatically emailed to the billing address on file. You can also download past invoices from Settings > Billing > Invoice History.
+
+## Account & Security
+
+Q: How do I reset my password?
+A: Click "Forgot Password" on the login page. Enter your email address and we will send a reset link within a few minutes. The link expires after 30 minutes. Check your spam folder if you don't see it.
+
+Q: How do I enable two-factor authentication?
+A: Go to Settings > Security > Two-Factor Authentication. We support authenticator apps (Google Authenticator, Authy) and SMS. Authenticator apps are recommended for better security.
+
+Q: How do I change my email address?
+A: Go to Settings > Account > Email Address. Enter your new email and confirm your password. A verification link will be sent to the new email address before the change takes effect.
+
+Q: What happens if I lose access to my two-factor authentication device?
+A: Use one of the backup codes provided when you set up 2FA. If you don't have backup codes, contact support with a government-issued ID and we can verify your identity and disable 2FA for you.
+
+Q: How do I delete my account?
+A: Go to Settings > Account > Delete Account. This action is permanent and cannot be undone. All your data will be deleted within 30 days. We recommend exporting your data first from Settings > Data Export.
+
+## Features & Usage
+
+Q: How many users can I add to my workspace?
+A: The Starter plan allows up to 5 users. The Professional plan allows up to 25 users. The Enterprise plan has no user limit. You can add users from Settings > Workspace > Members.
+
+Q: Is there a free trial?
+A: Yes. All new accounts start with a 14-day free trial of the Professional plan, no credit card required. At the end of the trial, you can choose a paid plan or downgrade to the free Starter plan.
+
+Q: Can I use the API on the free plan?
+A: API access is available on the Professional and Enterprise plans only. The API allows you to programmatically create, read, update, and delete resources. Documentation is available at docs.example.com/api.
+
+Q: How do I export my data?
+A: Go to Settings > Data Export. You can export all your data as a CSV or JSON file. Large exports may take a few minutes and will be emailed to you when ready.
+
+Q: Does the app work offline?
+A: The web app requires an internet connection. However, our mobile apps (iOS and Android) support limited offline mode — you can view and edit existing items, and changes sync automatically when you reconnect.
+
+## Integrations
+
+Q: Which third-party tools do you integrate with?
+A: We integrate with Slack, Google Workspace, Microsoft Teams, GitHub, Jira, Zapier, and over 50 other tools. The full list is available in Settings > Integrations.
+
+Q: How do I connect Slack notifications?
+A: Go to Settings > Integrations > Slack. Click "Connect" and authorize the app in Slack. You can then choose which events trigger notifications and which Slack channel they post to.
+
+Q: Is there a Zapier integration?
+A: Yes. Search for our app on Zapier and connect it using your API key, which you can find in Settings > API. With Zapier you can build workflows that connect our app to thousands of other services.
+
+## Support
+
+Q: How do I contact support?
+A: You can reach support through the in-app chat (click the help icon in the bottom right), by emailing support@example.com, or by submitting a ticket at help.example.com. Response times are within 24 hours for Starter, 4 hours for Professional, and 1 hour for Enterprise.
+
+Q: Do you offer onboarding assistance?
+A: Enterprise plan customers get a dedicated onboarding specialist. Professional plan customers have access to group onboarding webinars held every Tuesday and Thursday. All users have access to our help center at help.example.com.
+
+Q: Where can I find video tutorials?
+A: Video tutorials are available on our YouTube channel and at help.example.com/videos. They cover everything from getting started to advanced workflows.
